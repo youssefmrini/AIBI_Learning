@@ -3,7 +3,7 @@
 This guide compiles the best resources for mastering **Databricks AI/BI**, focusing on **AIBI Genie/ AIBI Dashboard and Databricks One**
 ---
 
-### 1. ✍️ Featured Medium Authors (The "klearn" Experts)
+### 1. ✍️ Featured Medium Authors
 * **[Andrea Pica](https://medium.com/@andrea0pica):** A definitive source for **Genie Space Optimization**.
     * **Focus:** Bridging the gap between raw data and business answers using the "Knowledge Layer."
     * **Key Insight:** Treat Genie as a "Product" by curating instructions, example SQL, and trusted assets rather than just dumping tables.
