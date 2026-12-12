@@ -1,8 +1,18 @@
-# Databricks AI/BI Resource Guide
+# Databricks AI/BI — Learning Guide & Hands-On Demos
 
-A curated list of learning resources for mastering **Databricks AI/BI** — **AI/BI Genie**, **AI/BI Dashboards**, **Unity Catalog Metric Views**, and **Databricks One**.
+Curated resources and hands-on code for mastering **Databricks AI/BI** — **AI/BI Genie**, **AI/BI Dashboards**, **External Dashboard Embedding**, **Unity Catalog Metric Views**, and **Databricks One**.
 
 ---
+
+## Hands-On Demos
+
+| Demo | Path | What it shows |
+|---|---|---|
+| **External Dashboard Embedding (SSO + OAuth)** | [`embed-dashboard-sso/`](./embed-dashboard-sso/) | Full Flask + `@databricks/aibi-client` reference app minting user-scoped tokens via Service Principal OAuth with `__aibi_external_value` row-level filtering, plus a sample data generator notebook (`Generate Data.ipynb`). |
+
+---
+
+## Learning Resources
 
 ### 1. Featured Community Authors
 
@@ -10,21 +20,16 @@ A curated list of learning resources for mastering **Databricks AI/BI** — **AI
 - **[Christophe Chieu](https://medium.com/@christophechieu)** — Metric standardization, AI/BI Dashboarding, and reusable Unity Catalog Metric Views.
 - **[Youssef Mrini](https://medium.com/@youssefmrini)** — Databricks AI/BI, Genie, and lakehouse architecture articles.
 
----
-
 ### 2. YouTube Channels
 
 - **[Databricks Official](https://www.youtube.com/@Databricks)** — Keynotes, product launches, and "What's New" updates across AI/BI and Genie.
 - **[NextGenLakehouse](https://www.youtube.com/@nextgenlakehouse)** — Hands-on Databricks walkthroughs, demos, and monthly platform updates.
 
----
-
 ### 3. Official Blogs & Documentation
 
 - **[The Databricks Blog: AI/BI](https://www.databricks.com/blog/category/aibi)** — Announcements and deep dives on Genie, AI/BI Dashboards, and the Genie API.
 - **[Official Genie Documentation](https://docs.databricks.com/en/genie/index.html)** — Reference docs for Knowledge Stores, benchmarks, and Trusted Assets.
-
----
+- **[Embed Dashboards for External Users](https://docs.databricks.com/aws/en/dashboards/embedding/external-embed)** — Official architecture and API reference for external embedding.
 
 ### 4. Core Learning Curriculum
 
@@ -35,4 +40,4 @@ A curated list of learning resources for mastering **Databricks AI/BI** — **AI
 
 ---
 
-*See also: [`youssefmrini/embed_dashboard_AIBI`](https://github.com/youssefmrini/embed_dashboard_AIBI) for embedding AI/BI Dashboards in external apps, and [`youssefmrini/Databricks-learning`](https://github.com/youssefmrini/Databricks-learning) for the full Databricks learning roadmap.*
+*See also: [`youssefmrini/Databricks-learning`](https://github.com/youssefmrini/Databricks-learning) for the complete Databricks learning roadmap, and [`youssefmrini/Databricks-Assets`](https://github.com/youssefmrini/Databricks-Assets) for importable AI/BI dashboards and notebooks.*
